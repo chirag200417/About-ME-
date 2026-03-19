@@ -6,8 +6,7 @@ KS Institute of Technology · BE in AI & ML
 
 About
 
-I'm a recent BE graduate in Artificial Intelligence & Machine Learning from KS Institute of Technology, passionate about understanding how AI systems work under the hood. I've built a RAG (Retrieval-Augmented Generation) system over audio and video data, and I'm continuously expanding my project portfolio. My goal is to go deep — from training neural networks to building autonomous AI agents and eventually developing a self-evolving AI brain.
-
+I'm a recent BE graduate in Artificial Intelligence & Machine Learning from KS Institute of Technology, passionate about understanding how AI systems work under the hood. I've built a RAG (Retrieval-Augmented Generation) system over audio and video data, and I'm continuously expanding my project portfolio. My goal is to go deep — from training neural networks to building autonomous AI agents
 Skills & expertise
 
 Machine Learning
